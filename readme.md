@@ -22,7 +22,7 @@
 
 Q：スクロールバーが邪魔です
 A：HTML側で<BODY scroll="no">すれば無くなるで。基本的には、ただのIEを使おとるさかいな
-
+　
 文章：kubohisa (Twitter: @kubohisa)
 
 
