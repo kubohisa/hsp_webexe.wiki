@@ -24,6 +24,10 @@ Q：スクロールバーが邪魔です
 
 A：HTML側で&lt;BODY scroll="no"&gt;すれば無くなるで。基本的には、ただのIEを使おとるさかいな
 
+Q:アイコンを変更できますか？
+
+A:HSP3.4を使おとるさかい、Resource Hacker™（ http://www.angusj.com/resourcehacker/ ）を使おた方が早いそうや。まぁ、「HSP　アイコン　変更」で検索で探せばアイコン変更方法が見つかるで
+
 文章：kubohisa (Twitter: @kubohisa)
 
 
